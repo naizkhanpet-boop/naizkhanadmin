@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  background: #fbf6ee;
+  color: #5a3019;
+}
+
+@layer components {
+  .a-input {
+    @apply w-full rounded-xl border-2 border-line bg-white px-3.5 py-2.5 text-[15px] font-bold text-brown-ink outline-none transition focus:border-peach;
+  }
+  .a-label {
+    @apply flex flex-col gap-1.5 text-sm font-black text-brown-ink;
+  }
+  .a-btn {
+    @apply inline-flex min-h-[40px] items-center justify-center gap-2 rounded-xl px-4 py-2 text-sm font-black transition disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .a-btn-primary {
+    @apply a-btn bg-berry text-white hover:bg-berry-dark;
+  }
+  .a-btn-dark {
+    @apply a-btn bg-brown text-white hover:bg-brown-ink;
+  }
+  .a-btn-ghost {
+    @apply a-btn border-2 border-line bg-white text-brown-ink hover:border-peach;
+  }
+  .a-btn-ok {
+    @apply a-btn bg-leaf text-white hover:opacity-90;
+  }
+  .a-card {
+    @apply rounded-2xl bg-white p-5 shadow-card;
+  }
+  .a-th {
+    @apply whitespace-nowrap px-4 py-3 text-left text-xs font-black uppercase tracking-wide text-brown-muted;
+  }
+  .a-td {
+    @apply px-4 py-3 align-middle text-sm font-bold;
+  }
+  .a-tab {
+    @apply rounded-full border-2 border-line bg-white px-4 py-2 text-sm font-black transition hover:border-peach;
+  }
+  .a-tab-active {
+    @apply border-brown bg-brown text-white hover:border-brown;
+  }
+}
